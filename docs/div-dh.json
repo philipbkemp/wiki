@@ -115,5 +115,14 @@
     "URB_LOR=2-5",
     "MER_FOL=0-2",
     "KOE_MAM=1-5",
-    "BET_UTP=2-0"
+    "BET_UTP=2-0",
+
+    "UTP_MND=2-2",
+    "AVB_ROD=2-3",
+    "BVL_LUX=3-1",
+    "FEU_BER=2-0",
+    "JEC_URB=6-1",
+    "MER_LOR=4-4",
+    "FOL_KOE=2-1",
+    "MAM_BET=8-2"
 ]

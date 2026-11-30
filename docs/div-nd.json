@@ -114,5 +114,13 @@
     "KAE_MON=2-2",
     "ETZ_UNA=0-2",
     "DIF_PRO=4-4",
-    "VIC_JEU=3-2"
+    "VIC_JEU=3-2",
+
+    "WIL_HOS=2-0",
+    "WAL_RAC=4-1",
+    "RUM_KAE=2-5",
+    "MON_ETZ=3-0",
+    "UNA_SWI=2-1",
+    "PRO_VIC=6-0",
+    "JEU_DUD=3-3"
 ]
