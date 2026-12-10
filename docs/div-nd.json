@@ -131,5 +131,7 @@
     "SWI_MON=0-4",
     "ETZ_RUM=2-1",
     "KAE_WIL=7-0",
-    "HOS_RAC=3-6"
+    "HOS_RAC=3-6",
+
+    "BIS_DIF=2-3"
 ]
